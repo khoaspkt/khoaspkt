@@ -1,0 +1,8 @@
+Starting background process...
+Background process started with PID 1392
+[INFO] 2025-11-15 10:45:46.347 AM -- Using InMemoryTaskStore
+(node:1392) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[INFO] 2025-11-15 10:45:46.364 AM -- [CoreAgent] Agent Server started on http://localhost:44561
+[INFO] 2025-11-15 10:45:46.365 AM -- [CoreAgent] Agent Card: http://localhost:44561/.well-known/agent-card.json
+[INFO] 2025-11-15 10:45:46.365 AM -- [CoreAgent] Press Ctrl+C to stop the server

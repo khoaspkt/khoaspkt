@@ -1,0 +1,7 @@
+[Error - 12:48:56 AM] (node:1403) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[Error - 1:52:40 AM] Failed to load entities from /home/khoaspkt/ai-app-gcp/backend/node_modules/pdf-parse/package.json: Error: ENOENT: no such file or directory, open '/home/khoaspkt/ai-app-gcp/backend/node_modules/pdf-parse/package.json'
+[Error - 1:52:40 AM] Failed to load entities from /home/khoaspkt/ai-app-gcp/backend/node_modules/pdfjs-dist/package.json: Error: ENOENT: no such file or directory, open '/home/khoaspkt/ai-app-gcp/backend/node_modules/pdfjs-dist/package.json'
+[Error - 2:21:04 AM] Failed to load entities from /home/khoaspkt/ai-app-gcp/backend/node_modules/pdf-parse/package.json: Error: ENOENT: no such file or directory, open '/home/khoaspkt/ai-app-gcp/backend/node_modules/pdf-parse/package.json'
+[Error - 2:21:04 AM] Failed to load entities from /home/khoaspkt/ai-app-gcp/backend/node_modules/pdf-parse/node_modules/pdfjs-dist/package.json: Error: ENOENT: no such file or directory, open '/home/khoaspkt/ai-app-gcp/backend/node_modules/pdf-parse/node_modules/pdfjs-dist/package.json'
+[Error - 2:23:34 AM] Failed to load entities from /home/khoaspkt/ai-app-gcp/backend/node_modules/pdfjs-dist/package.json: Error: ENOENT: no such file or directory, open '/home/khoaspkt/ai-app-gcp/backend/node_modules/pdfjs-dist/package.json'

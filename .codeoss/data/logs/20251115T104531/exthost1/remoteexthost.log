@@ -1,0 +1,22 @@
+2025-11-15 10:45:34.789 [info] Extension host with pid 1250 started
+2025-11-15 10:45:34.789 [error] Error: EEXIST: file already exists, open '/home/khoaspkt/.codeoss/data/User/workspaceStorage/25fa1563/vscode.lock'
+2025-11-15 10:45:34.789 [info] Lock '/home/khoaspkt/.codeoss/data/User/workspaceStorage/25fa1563/vscode.lock': Could not acquire lock, checking if the file is stale.
+2025-11-15 10:45:34.790 [info] Lock '/home/khoaspkt/.codeoss/data/User/workspaceStorage/25fa1563/vscode.lock': The lock looks stale, waiting for 2s.
+2025-11-15 10:45:34.906 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onView:cloudcode.gemini.chatView'
+2025-11-15 10:45:34.907 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-15 10:45:34.907 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2025-11-15 10:45:35.933 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-15 10:45:36.791 [info] Lock '/home/khoaspkt/.codeoss/data/User/workspaceStorage/25fa1563/vscode.lock': The lock looks stale even after waiting for 2s.
+2025-11-15 10:45:36.791 [info] Lock '/home/khoaspkt/.codeoss/data/User/workspaceStorage/25fa1563/vscode.lock': Deleting a stale lock.
+2025-11-15 10:45:36.801 [info] Lock '/home/khoaspkt/.codeoss/data/User/workspaceStorage/25fa1563/vscode.lock': Lock acquired.
+2025-11-15 10:45:37.065 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-15 10:45:37.065 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-15 10:45:37.292 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onCommand:cloudshell.isAuthorized'
+2025-11-15 10:45:37.396 [info] Eager extensions activated
+2025-11-15 10:45:37.397 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 10:45:37.397 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 10:45:37.398 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 10:45:37.398 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-15 10:45:38.251 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-15 10:45:38.252 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-15 10:45:39.040 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'

@@ -1,0 +1,16 @@
+{
+  "name": "zip-processor",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.0.0",
+    "@google-cloud/storage": "^7.0.0",
+    "@google-cloud/firestore": "^7.0.0",
+    "jszip": "^3.10.1",
+    "pdfreader": "^3.0.2",
+    "mammoth": "^1.7.0"
+  },
+  "scripts": {
+    "start": "functions-framework --target=processZip"
+  }
+}

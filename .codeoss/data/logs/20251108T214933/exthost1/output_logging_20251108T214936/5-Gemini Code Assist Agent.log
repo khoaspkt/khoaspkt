@@ -1,0 +1,9 @@
+Starting background process...
+Background process started with PID 1384
+[INFO] 2025-11-08 21:49:46.716 PM -- Using InMemoryTaskStore
+[INFO] 2025-11-08 21:49:46.728 PM -- [CoreAgent] Agent Server started on http://localhost:42339
+[INFO] 2025-11-08 21:49:46.729 PM -- [CoreAgent] Agent Card: http://localhost:42339/.well-known/agent.json
+[INFO] 2025-11-08 21:49:46.729 PM -- BANANA!
+[INFO] 2025-11-08 21:49:46.729 PM -- [CoreAgent] Press Ctrl+C to stop the server
+(node:1384) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)

@@ -1,0 +1,25 @@
+[Info  - 3:05:14 PM] 2025/11/08 15:05:14 Created View (#1)
+	directory=/home/khoaspkt
+	view_type="AdHoc"
+	root_dir="file:///home/khoaspkt"
+	go_version="go version go1.25.3 linux/amd64"
+	build_flags=[]
+	env={GOOS:linux GOARCH:amd64 GOCACHE:/home/khoaspkt/.cache/go-build GOMODCACHE:/home/khoaspkt/gopath/pkg/mod GOPATH:/home/khoaspkt/gopath:/google/gopath GOPRIVATE: GOFLAGS: GO111MODULE: GOTOOLCHAIN:auto GOROOT:/usr/local/go GoVersion:25 GoVersionOutput:go version go1.25.3 linux/amd64
+ ExplicitGOWORK: EffectiveGOPACKAGESDRIVER:}
+	env_overlay=[]
+
+[Info  - 3:05:14 PM] 2025/11/08 15:05:14 go/packages.Load #1
+	view_id="1"
+	snapshot=0
+	directory=/home/khoaspkt
+	query=[./ builtin]
+	packages=2
+	duration=161.73432ms
+
+[Info  - 3:05:44 PM] 2025/11/08 15:05:44 background imports cache refresh starting
+
+[Info  - 3:05:44 PM] 2025/11/08 15:05:44 background refresh finished after 4.950584ms
+
+[Info  - 3:17:09 PM] 2025/11/08 15:17:09 Shutdown session
+	shutdown_session=1
+

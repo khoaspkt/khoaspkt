@@ -1,0 +1,19 @@
+2025-11-09 07:50:04.454 [info] 
+
+
+
+
+2025-11-09 07:50:04.454 [info] Extension host agent started.
+2025-11-09 07:50:05.819 [info] [127.0.0.1][a6331fc4][ManagementConnection] New connection established.
+2025-11-09 07:50:07.317 [info] [127.0.0.1][a91360a6][ExtensionHostConnection] New connection established.
+2025-11-09 07:50:07.962 [info] [127.0.0.1][a91360a6][ExtensionHostConnection] <1258> Launched Extension Host Process.
+2025-11-09 08:07:23.146 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-11-09 08:46:36.519 [info] [127.0.0.1][a6331fc4][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-11-09 08:46:54.328 [info] [127.0.0.1][a6331fc4][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-11-09 08:46:54.329 [info] [127.0.0.1][a91360a6][ExtensionHostConnection] The client has reconnected.
+2025-11-09 08:46:54.457 [info] [127.0.0.1][a6331fc4][ManagementConnection] The client has reconnected.
+2025-11-09 09:19:46.266 [info] [127.0.0.1][a6331fc4][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-11-09 09:34:50.516 [info] [127.0.0.1][a6331fc4][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-11-09 09:34:50.517 [info] [127.0.0.1][a6331fc4][ManagementConnection] The client has reconnected.
+2025-11-09 09:34:50.652 [info] [127.0.0.1][a91360a6][ExtensionHostConnection] The client has reconnected.
+2025-11-09 10:21:42.239 [info] [127.0.0.1][a6331fc4][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

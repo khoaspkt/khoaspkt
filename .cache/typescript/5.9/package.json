@@ -1,0 +1,1 @@
+{"private":true,"dependencies":{"types-registry":"^0.1.746"},"devDependencies":{"@types/body-parser":"^1.19.6","@types/cors":"^2.8.19","@types/express":"^5.0.5","@types/node":"^24.10.1","@types/object-assign":"^4.0.33","@types/react":"^19.2.5","@types/serve-static":"^2.2.0","@types/vary":"^1.1.3"}}

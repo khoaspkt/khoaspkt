@@ -1,0 +1,15 @@
+2025-11-09 00:48:37.864 [info] 
+
+
+
+
+2025-11-09 00:48:37.864 [info] Extension host agent started.
+2025-11-09 00:48:39.294 [info] [127.0.0.1][38b556e7][ManagementConnection] New connection established.
+2025-11-09 00:48:39.337 [info] [127.0.0.1][3feded2d][ExtensionHostConnection] New connection established.
+2025-11-09 00:48:40.163 [info] [127.0.0.1][3feded2d][ExtensionHostConnection] <1231> Launched Extension Host Process.
+2025-11-09 01:52:40.411 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-11-09 01:52:40.412 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-11-09 02:21:04.164 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-11-09 02:21:04.169 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-11-09 02:23:34.362 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-11-09 02:42:20.179 [info] [127.0.0.1][38b556e7][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

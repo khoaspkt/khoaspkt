@@ -1,0 +1,31 @@
+2025-11-08 15:05:13.513 [warning] Dir "/home/khoaspkt/.pixi/envs" is not watchable (directory does not exist)
+2025-11-08 15:05:13.513 [info] Starting Environment refresh
+2025-11-08 15:05:13.513 [info] Searching for interpreters in posix paths locator
+2025-11-08 15:05:13.513 [info] Searching for pyenv environments
+2025-11-08 15:05:13.513 [info] Searching for conda environments
+2025-11-08 15:05:13.513 [info] Searching for global virtual environments
+2025-11-08 15:05:13.513 [info] Searching for custom virtual environments
+2025-11-08 15:05:13.513 [info] pyenv is not installed
+2025-11-08 15:05:13.513 [info] Finished searching for pyenv environments: 16 milliseconds
+2025-11-08 15:05:13.513 [info] Finished searching for custom virtual envs: 15 milliseconds
+2025-11-08 15:05:13.513 [info] > conda info --json
+2025-11-08 15:05:13.513 [info] > hatch env show --json
+2025-11-08 15:05:13.513 [info] cwd: .
+2025-11-08 15:05:13.513 [info] > pyenv which python
+2025-11-08 15:05:13.513 [info] cwd: .
+2025-11-08 15:05:13.513 [info] Finished searching for global virtual envs: 47 milliseconds
+2025-11-08 15:05:13.516 [info] Found: /bin/python --> /bin/python3.12
+2025-11-08 15:05:13.519 [info] Found: /bin/python3 --> /bin/python3.12
+2025-11-08 15:05:13.520 [info] Found: /bin/python3.12 --> /bin/python3.12
+2025-11-08 15:05:13.537 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2025-11-08 15:05:13.537 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2025-11-08 15:05:13.537 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12
+2025-11-08 15:05:13.589 [info] Finished searching for interpreters in posix paths locator: 137 milliseconds
+2025-11-08 15:05:13.589 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2025-11-08 15:05:13.608 [info] > /usr/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2025-11-08 15:05:13.608 [info] Environments refresh paths discovered (event): 165 milliseconds
+2025-11-08 15:05:13.608 [info] Environments refresh paths discovered: 166 milliseconds
+2025-11-08 15:05:13.689 [info] Environments refresh finished (event): 247 milliseconds
+2025-11-08 15:05:13.708 [info] Environment refresh took 265 milliseconds
+2025-11-08 15:05:13.718 [info] Python interpreter path: /bin/python
+2025-11-08 15:05:17.023 [info] Starting Jedi language server for khoaspkt.
